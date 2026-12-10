@@ -1,0 +1,11 @@
+Model,CV AUPRC,Accuracy,Recall,Precision,F1,AUPRC,ROC-AUC,Best params
+SVM,0.9987,0.9649,0.9459,0.9943,0.9695,0.9966,0.9932,"{'C': 100, 'gamma': 0.001}"
+LightGBM,0.9971,0.9681,0.9622,0.9834,0.9727,0.9975,0.9959,"{'learning_rate': 0.1, 'num_leaves': 15}"
+Random Forest,0.9967,0.9585,0.9514,0.9778,0.9644,0.9963,0.9945,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 200}"
+XGBoost,0.9956,0.9585,0.9514,0.9778,0.9644,0.996,0.9933,"{'learning_rate': 0.1, 'max_depth': 3}"
+KNN,0.9913,0.9489,0.9297,0.9829,0.9556,0.9918,0.9879,"{'n_neighbors': 11, 'weights': 'distance'}"
+AdaBoost,0.9905,0.9585,0.9622,0.9674,0.9648,0.9911,0.9843,"{'learning_rate': 1.0, 'n_estimators': 200}"
+MLP,0.9897,0.9553,0.9514,0.9724,0.9617,0.9927,0.9861,"{'alpha': 0.0001, 'hidden_layer_sizes': (128,)}"
+Logistic Regression,0.9876,0.9617,0.9622,0.9727,0.9674,0.9819,0.9741,{'C': 0.1}
+Gaussian NB,0.9324,0.7316,0.9676,0.6965,0.81,0.9319,0.8977,{'var_smoothing': 0.1}
+Decision Tree,0.9118,0.9201,0.9243,0.9396,0.9319,0.9455,0.9487,"{'max_depth': None, 'min_samples_leaf': 5}"
