@@ -1,0 +1,17 @@
+{
+  "best_params": {
+    "pca__n_components": "128",
+    "svc__C": "100",
+    "svc__gamma": "0.001",
+    "svc__kernel": "rbf"
+  },
+  "cv_auprc": 0.9987375192890401,
+  "Model": "SVM (SVC)",
+  "Accuracy": 0.9648562300319489,
+  "Recall": 0.9459459459459459,
+  "Precision": 0.9943181818181818,
+  "F1": 0.9695290858725761,
+  "AUPRC": 0.9966477134748577,
+  "ROC-AUC": 0.9932010135135135,
+  "Baseline AUPRC (= fraud share)": 0.5910543130990416
+}

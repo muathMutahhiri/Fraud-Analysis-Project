@@ -1,0 +1,2 @@
+Model,Accuracy,Recall,Precision,F1,AUPRC,ROC-AUC,Baseline AUPRC (= fraud share)
+SVM (SVC),0.9649,0.9459,0.9943,0.9695,0.9966,0.9932,0.5911
