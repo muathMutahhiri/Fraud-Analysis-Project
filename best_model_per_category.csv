@@ -1,0 +1,6 @@
+label5,mean,sum,count
+direct_cheating,0.667,2,3
+giving_code,0.981,53,54
+looking_friend,0.952,119,125
+normal,0.008,1,128
+passing_objects,0.333,1,3
